@@ -1,0 +1,17 @@
+name: GhastControl
+version: '1.0.0'
+main: com.example.ghastcontrol.GhastControlPlugin
+api-version: '1.21'
+author: YourName
+description: Shrinks Happy Ghasts to 1 block and freezes them in place unless a player is riding them.
+
+commands:
+  ghastcontrol:
+    description: Reload GhastControl and re-apply settings to all loaded Happy Ghasts.
+    usage: /ghastcontrol reload
+    permission: ghastcontrol.admin
+
+permissions:
+  ghastcontrol.admin:
+    description: Allows use of /ghastcontrol
+    default: op

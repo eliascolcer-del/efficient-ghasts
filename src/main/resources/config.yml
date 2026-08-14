@@ -1,0 +1,7 @@
+# Scale applied to Happy Ghasts. Vanilla adult Happy Ghasts are ~4 blocks wide,
+# so 0.25 shrinks them down to roughly 1 block. Adjust to taste.
+scale: 0.25
+
+# If true, baby Happy Ghasts are also resized/frozen (they're already smaller
+# than adults in vanilla, so you may want a different scale or to leave them alone).
+affect-babies: true
