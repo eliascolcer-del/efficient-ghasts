@@ -67,7 +67,7 @@ public final class GhastControlPlugin extends JavaPlugin implements Listener {
     }
 
     private boolean eligible(HappyGhast ghast) {
-        return affectBabies || !ghast.isBaby();
+        return affectBabies || ghast.isAdult();
     }
 
     @EventHandler
